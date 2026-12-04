@@ -11,7 +11,7 @@
     "db:migrate": "node --env-file-if-exists=../../.env --import tsx scripts/migrate.ts"
   },
   "dependencies": {
-    "@nestjs/common": "11.1.6",
+    "@nestjs/common": "12.6.3",
     "@nestjs/core": "11.1.6",
     "@nestjs/platform-express": "11.1.6",
     "pg": "8.16.3",
